@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Smooth scrolling when clicking anchor links like #products or #top */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #eaeded;
+    color: #111;
+}
+
+/* --- Top Navigation Bar --- */
+.navbar {
+    background-color: #131921;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff9900;
+}
+
+.search-bar {
+    display: flex;
+    flex: 1;
+    max-width: 500px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 10px 18px;
+    background-color: #ff9900;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #e68a00;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #ff9900;
+}
+
+.cart-btn {
+    font-weight: bold;
+}
+
+/* --- Sub Navigation Bar --- */
+.sub-nav {
+    background-color: #232f3e;
+    padding: 10px 25px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.sub-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.sub-nav a:hover {
+    text-decoration: underline;
+}
+
+/* --- Hero Banner --- */
+.hero {
+    background-color: #37475a;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #ffd814;
+    color: #111;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.hero-btn:hover {
+    background-color: #f7ca00;
+}
+
+/* --- Shared Section Styling --- */
+.section {
+    padding: 40px 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Flexbox container that automatically wraps cards on smaller screens */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* --- Category Cards --- */
+.category-card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.category-card .icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+/* --- Product Cards --- */
+.product-card {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-img {
+    font-size: 60px;
+    text-align: center;
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b12704;
+    margin-bottom: 8px;
+}
+
+.desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.buy-btn {
+    background-color: #ffd814;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background-color: #f7ca00;
+}
+
+/* --- Back to Top & Footer --- */
+.back-to-top {
+    display: block;
+    background-color: #37475a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-to-top:hover {
+    background-color: #485769;
+}
+
+.footer {
+    background-color: #131921;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
